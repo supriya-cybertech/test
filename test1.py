@@ -1,3 +1,3 @@
 print("Hello, World!")
 print("This is a test file.")
-print
+print("Let's add some more lines.")
